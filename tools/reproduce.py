@@ -272,7 +272,7 @@ version falls in it); the documentation commit is dated the retrieval day of the
 
 ## AI
 
-Built by Claude Code with Claude Opus 5.5 (`claude-opus-5-5`), which researched the source, wrote the scripts and the
+Built by an AI model, which researched the source, wrote the scripts and the
 documentation. No AI wrote or edited legal text, and no model runs at build time: every word of law comes from the
 official pages, moved by the code above.
 """
