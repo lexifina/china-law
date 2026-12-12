@@ -236,14 +236,19 @@ class Smoke:
     def follow(self):
         checked = []
         for path in ('宪法/第011条.md', '宪法/第008条.md', '宪法/序言.md'):
-            out = self.git('log', '--follow', '--format=%an%x09%(trailers:key=In-force,valueonly,separator=)', 'main', '--', path)
+            out = self.git('log', '--follow', '--format=%an%x09%(trailers:key=In-force,valueonly,separator=)%x09'
+                           '%(trailers:key=Kind,valueonly,separator=)', 'main', '--', path)
             # the layout commit (Lexifina, no In-force) only moved the file
             rows = [l.split('\t') for l in out.splitlines() if l and not l.startswith('Lexifina\t')]
             assert len(rows) >= 2, f'{path}: {len(rows)} commits'
-            days = [d.strip() for _, d in rows]
-            assert days == sorted(days, reverse=True), f'{path}: not in date order {days}'
-            assert all(LAW.match(a) or a == PUBLISHER for a, _ in rows), f'{path}: authors {[a for a, _ in rows]}'
-            assert sum(1 for a, _ in rows if LAW.match(a)) >= 2, f'{path}: fewer than two acts'
+            # Labelled corrections and ordinary versions are two sequences, each in date order. Back-fills
+            # (REPRODUCE.md, "Earlier versions found later") are commits on top of the history with older days,
+            # followed by a tip restore, so in log order the corrections come first and restart the dates.
+            for corr in (True, False):
+                days = [d.strip() for _, d, k in rows if (k.strip() == 'correction') == corr]
+                assert days == sorted(days, reverse=True), f'{path}: not in date order {days}'
+            assert all(LAW.match(a) or a == PUBLISHER for a, _, _ in rows), f'{path}: authors {[a for a, _, _ in rows]}'
+            assert sum(1 for a, _, _ in rows if LAW.match(a)) >= 2, f'{path}: fewer than two acts'
             checked.append(f'{path} {len(rows)} commits')
         return '; '.join(checked)
 

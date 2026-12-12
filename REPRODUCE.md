@@ -430,4 +430,5 @@ has not yet been read from an official text; they stay as published until it is.
 - **Test.** `python tools/test_repo.py` checks the dating rules on every part of the record: an In-force day (or, in
   a document tree, the documented basis of its day) on every law commit, author date noon Asia/Shanghai of In-force,
   nothing dated after now, labelled corrections by Lexifina or the source, and no adoption-day, page-date or estimated
-  day that `data/date-corrections.json` does not account for.
+  day that `data/date-corrections.json` does not account for. Its test 3 (`git log --follow` in date order) checks
+  the labelled corrections and the ordinary versions of a file as two sequences, each in date order.
