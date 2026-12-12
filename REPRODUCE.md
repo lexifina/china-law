@@ -432,3 +432,20 @@ has not yet been read from an official text; they stay as published until it is.
   nothing dated after now, labelled corrections by Lexifina or the source, and no adoption-day, page-date or estimated
   day that `data/date-corrections.json` does not account for. Its test 3 (`git log --follow` in date order) checks
   the labelled corrections and the ordinary versions of a file as two sequences, each in date order.
+
+<!-- backfill-2026-12-13: begin -->
+## Earlier versions found later (13 December 2026)
+
+Pages read for the back-fills of 个人所得税法 and 企业所得税法 (batch R in data/date-corrections.json), one request at a time per host, at least 10 s apart. Blocks are parsed by `tools/parse.py`; the letters and digits of each page's law text must equal those of the article files. The rate tables of 个人所得税法 are written one row per line, cells joined by " | ", as in the 2018 text; 国家税务总局 pages run the cells of a table together, and they are split by the tables' fixed row pattern (级数, band, 税率) with the letters unchanged. The 2017 version of 企业所得税法 is the 2007 text with 第九条 replaced by the words of the 2017 decision the record holds.
+
+| Act | In force | Page | Retrieved | sha256 of the page |
+| --- | --- | --- | --- | --- |
+| 中华人民共和国个人所得税法 | 2007-06-29 | https://www.chinatax.gov.cn/chinatax/n810341/n810765/n812176/200707/c1194141/content.html | 2026-12-13 | `22cf596482274e49` |
+| 中华人民共和国个人所得税法 | 2008-03-01 | http://www.npc.gov.cn/zgrdw/wxzl/gongbao/2008-02/23/content_1462433.htm | 2026-12-13 | `d9d1b2a50214e014` |
+| 中华人民共和国个人所得税法 | 2008-03-01 | https://www.chinatax.gov.cn/chinatax/n810341/n810765/n812176/200712/c1193072/content.html | 2026-12-13 | `b8805828c16514dd` |
+| 中华人民共和国个人所得税法 | 2011-09-01 | https://www.chinatax.gov.cn/chinatax/n810341/n810765/n812156/201107/c1186505/content.html | 2026-12-13 | `f331bf76a7991f0b` |
+| 中华人民共和国个人所得税法 | 2011-09-01 | http://www.npc.gov.cn/zgrdw/huiyi/lfzt/grsdsfxz/2011-09/15/content_1673051.htm | 2026-12-13 | `a2061f6111f63517` |
+| 中华人民共和国企业所得税法 | 2008-01-01 | https://www.chinatax.gov.cn/chinatax/n810341/n810765/n812176/200703/c1194934/content.html | 2026-12-13 | `34213101424d1595` |
+
+www.npc.gov.cn and www.gov.cn answered 403 and fgk.chinatax.gov.cn a verification page during this work; under the rules above they were not asked again.
+<!-- backfill-2026-12-13: end -->
