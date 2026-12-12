@@ -1,7 +1,12 @@
 # 中华人民共和国宪法
 
-7 versions in this record, in force from 1982-12-04: the 1982 text, five amendments (the last in force
-from 2018-03-11) and an editorial version of 2018-03-21 (the glyphs of the 中国人大网 2018 text).
+12 versions in this record, in force from 1954-09-20: the 1954, 1975 and 1978 texts, the 1979 and 1980
+resolutions amending the 1978 text, the 1982 text, five amendments (the last in force from 2018-03-11) and an
+editorial version of 2018-03-21 (the glyphs of the 中国人大网 2018 text). The five versions before 1982 were
+found after the later history was published: they are back-filled as labelled corrections (`Kind: correction`)
+that `tools/on_date.py` applies to 1954-09-20..1982-12-03, and seven corrections after them restore today's
+text one instrument at a time, so that `git blame` names the act that made each line. The table is for the
+text in force now.
 Article numbers are those of the version in force: the 2018 amendment inserted 第一百二十三条 to
 第一百二十七条 and moved the old 第一百二十三条 to 第一百三十八条 to 第一百二十八条 to 第一百四十三条.
 
