@@ -105,3 +105,5 @@ python3 tools/law.py show 2026-01-01 china/national/acts/laodonghetongfa/art-066
 - [performance/](https://github.com/lexifina/global-law/tree/main/performance): 工具速度的实测结果
 - [visualisations/](https://github.com/lexifina/global-law/tree/main/visualisations): 贯通全球法律的图表与关联
 - [漏洞](https://github.com/lexifina/global-law/tree/main/vulnerabilities): 已公布法律文本中的错误
+
+核对合作方：[Lean CN Law 中国法律形式化开源社区](https://github.com/lean-cn-law)，以 Lean 4 形式化验证中国成文法的开放社区。他们对照全国人大《现行有效法律目录》逐部核对了本仓库，发现的错误已在 [#1](https://github.com/lexifina/china-law/issues/1) 中修正。项目：[lean-cn-law/lean-cn-law](https://github.com/lean-cn-law/lean-cn-law) · 社区：[lean-cn-law.com](https://lean-cn-law.com/)

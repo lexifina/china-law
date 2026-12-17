@@ -103,3 +103,5 @@ From [lexifina/global-law](https://github.com/lexifina/global-law):
 - [performance/](https://github.com/lexifina/global-law/tree/main/performance): how fast the tools are, measured
 - [visualisations/](https://github.com/lexifina/global-law/tree/main/visualisations): charts and bridges across the world's law
 - [Vulnerabilities](https://github.com/lexifina/global-law/tree/main/vulnerabilities): mistakes in legislation as published
+
+Verification collaborators: [Lean CN Law](https://github.com/lean-cn-law), an open community formalising Chinese statutory law in Lean 4. They checked this repository statute by statute against the NPC catalogue of laws in force; the errors they found were fixed in [#1](https://github.com/lexifina/china-law/issues/1). Project: [lean-cn-law/lean-cn-law](https://github.com/lean-cn-law/lean-cn-law) · Community: [lean-cn-law.com](https://lean-cn-law.com/)
