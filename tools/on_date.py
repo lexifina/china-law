@@ -15,7 +15,9 @@ trailer is the source of truth; do not rely on `git rev-list --before`, which re
 Folders and files have Chinese names since the layout commit of 2026-11-20 (Kind: layout). Before it, each act was a
 pinyin folder at the top (xianfa/, laodonghetongfa/) with files art-NNN.md, art-NNN-K.md (之K), xuyan.md, mulu.md and
 fujian-N.md. data/paths.json maps every old folder and file to its new place; this tool reads both, and accepts the
-old folder names too (python tools/on_date.py 2010-01-01 laodonghetongfa 66). Standard library only.
+old folder names too (python tools/on_date.py 2010-01-01 laodonghetongfa 66). A later `Redates: <commit> <day>` line
+by Lexifina gives a commit's day where its own trailer is missing or wrong (tools/corrections_reader.py). Standard
+library only.
 """
 import datetime as dt
 import json
@@ -23,6 +25,8 @@ import os
 import re
 import subprocess
 import sys
+
+import corrections_reader as cr
 
 NL = chr(10)
 RS, US, GS = chr(0x1e), chr(0x1f), chr(0x1d)
@@ -114,7 +118,7 @@ def _log(new: str, old: str | None) -> list[tuple[str, str, str, str]]:
         rec = rec.strip(NL)
         if rec:
             h, d, k, c = (rec.split(US) + ['', '', ''])[:4]
-            rows.append((h, d.strip(), k.strip(), c))
+            rows.append((h, cr.day_of(h, d.strip()), k.strip(), c))
     return rows
 
 
