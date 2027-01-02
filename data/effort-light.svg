@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="803" viewBox="0 0 880 803" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<!--fonts-->
+<defs><linearGradient id="yg-light" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a7f4b"/><stop offset="1" stop-color="#1a7f4b" stop-opacity="0.35"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="879" height="802" rx="8" fill="#ffffff" stroke="#dfe5e1"/>
+<rect x="710.6" y="27" width="141.4" height="24" rx="12" fill="#f4f6f5"/>
+<text x="781.3" y="43" text-anchor="middle" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#5f6e66">record to Nov 21, 2026</text>
+<text x="28" y="44" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#14201a">Chinese law as a git history</text>
+<rect x="28" y="70" width="824" height="72" rx="8" fill="#f4f6f5"/>
+<text x="44.0" y="105" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#14201a">28,770</text>
+<text x="44.0" y="126" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#5f6e66">acts</text>
+<line x1="156.9" y1="86" x2="156.9" y2="126" stroke="#dfe5e1"/>
+<text x="172.9" y="105" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#14201a">172,993</text>
+<text x="172.9" y="126" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#5f6e66">changes, as commits</text>
+<line x1="311.6" y1="86" x2="311.6" y2="126" stroke="#dfe5e1"/>
+<text x="327.6" y="105" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#14201a">1,231,346</text>
+<text x="327.6" y="126" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#5f6e66">provision files</text>
+<line x1="478.9" y1="86" x2="478.9" y2="126" stroke="#dfe5e1"/>
+<text x="494.9" y="105" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#14201a">134,852</text>
+<text x="494.9" y="126" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#5f6e66">laws and publishers credited</text>
+<line x1="684.7" y1="86" x2="684.7" y2="126" stroke="#dfe5e1"/>
+<text x="700.7" y="105" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#14201a">1891–2026</text>
+<text x="700.7" y="126" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#5f6e66">years of history</text>
+<rect x="28" y="160" width="824" height="236" rx="8" fill="#f4f6f5"/>
+<text x="46" y="188" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#14201a">Changes by the year they took effect</text>
+<line x1="90" y1="346.0" x2="834" y2="346.0" stroke="#e8ede9"/>
+<text x="82" y="350.0" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5f6e66">0</text>
+<line x1="90" y1="277.0" x2="834" y2="277.0" stroke="#e8ede9" stroke-dasharray="3 3"/>
+<text x="82" y="281.0" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5f6e66">10,000</text>
+<line x1="90" y1="208.0" x2="834" y2="208.0" stroke="#e8ede9" stroke-dasharray="3 3"/>
+<text x="82" y="212.0" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5f6e66">20,000</text>
+<rect x="90.40" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1891: 2 changes took effect</title></rect>
+<text x="142.0" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5f6e66">1900</text>
+<text x="251.4" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5f6e66">1920</text>
+<text x="360.8" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5f6e66">1940</text>
+<rect x="363.93" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1941: 2 changes took effect</title></rect>
+<rect x="385.81" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1945: 6 changes took effect</title></rect>
+<rect x="391.28" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1946: 2 changes took effect</title></rect>
+<rect x="396.75" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1947: 2 changes took effect</title></rect>
+<rect x="402.22" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1948: 2 changes took effect</title></rect>
+<rect x="407.69" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1949: 3 changes took effect</title></rect>
+<rect x="413.16" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1950: 36 changes took effect</title></rect>
+<rect x="418.64" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1951: 27 changes took effect</title></rect>
+<rect x="424.11" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1952: 56 changes took effect</title></rect>
+<rect x="429.58" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1953: 73 changes took effect</title></rect>
+<rect x="435.05" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1954: 102 changes took effect</title></rect>
+<rect x="440.52" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1955: 98 changes took effect</title></rect>
+<rect x="445.99" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1956: 164 changes took effect</title></rect>
+<rect x="451.46" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1957: 161 changes took effect</title></rect>
+<rect x="456.93" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1958: 101 changes took effect</title></rect>
+<rect x="462.40" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1959: 88 changes took effect</title></rect>
+<rect x="467.87" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1960: 110 changes took effect</title></rect>
+<text x="470.2" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5f6e66">1960</text>
+<rect x="473.34" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1961: 132 changes took effect</title></rect>
+<rect x="478.81" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1962: 88 changes took effect</title></rect>
+<rect x="484.28" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1963: 115 changes took effect</title></rect>
+<rect x="489.75" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1964: 149 changes took effect</title></rect>
+<rect x="495.22" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1965: 93 changes took effect</title></rect>
+<rect x="500.69" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1966: 103 changes took effect</title></rect>
+<rect x="506.16" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1967: 74 changes took effect</title></rect>
+<rect x="511.64" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1968: 86 changes took effect</title></rect>
+<rect x="517.11" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1969: 46 changes took effect</title></rect>
+<rect x="522.58" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1970: 79 changes took effect</title></rect>
+<rect x="528.05" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1971: 134 changes took effect</title></rect>
+<rect x="533.52" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1972: 166 changes took effect</title></rect>
+<rect x="538.99" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1973: 170 changes took effect</title></rect>
+<rect x="544.46" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1974: 190 changes took effect</title></rect>
+<rect x="549.93" y="344.4" width="4.67" height="1.6" rx="1.5" fill="url(#yg-light)"><title>1975: 228 changes took effect</title></rect>
+<rect x="555.40" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1976: 174 changes took effect</title></rect>
+<rect x="560.87" y="344.5" width="4.67" height="1.5" rx="1.5" fill="url(#yg-light)"><title>1977: 164 changes took effect</title></rect>
+<rect x="566.34" y="344.2" width="4.67" height="1.8" rx="1.5" fill="url(#yg-light)"><title>1978: 266 changes took effect</title></rect>
+<rect x="571.81" y="343.8" width="4.67" height="2.2" rx="1.5" fill="url(#yg-light)"><title>1979: 320 changes took effect</title></rect>
+<rect x="577.28" y="343.1" width="4.67" height="2.9" rx="1.5" fill="url(#yg-light)"><title>1980: 420 changes took effect</title></rect>
+<text x="579.6" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5f6e66">1980</text>
+<rect x="582.75" y="343.7" width="4.67" height="2.3" rx="1.5" fill="url(#yg-light)"><title>1981: 335 changes took effect</title></rect>
+<rect x="588.22" y="344.1" width="4.67" height="1.9" rx="1.5" fill="url(#yg-light)"><title>1982: 281 changes took effect</title></rect>
+<rect x="593.69" y="344.3" width="4.67" height="1.7" rx="1.5" fill="url(#yg-light)"><title>1983: 240 changes took effect</title></rect>
+<rect x="599.16" y="344.3" width="4.67" height="1.7" rx="1.5" fill="url(#yg-light)"><title>1984: 246 changes took effect</title></rect>
+<rect x="604.64" y="343.8" width="4.67" height="2.2" rx="1.5" fill="url(#yg-light)"><title>1985: 326 changes took effect</title></rect>
+<rect x="610.11" y="343.4" width="4.67" height="2.6" rx="1.5" fill="url(#yg-light)"><title>1986: 384 changes took effect</title></rect>
+<rect x="615.58" y="344.1" width="4.67" height="1.9" rx="1.5" fill="url(#yg-light)"><title>1987: 269 changes took effect</title></rect>
+<rect x="621.05" y="343.7" width="4.67" height="2.3" rx="1.5" fill="url(#yg-light)"><title>1988: 334 changes took effect</title></rect>
+<rect x="626.52" y="343.9" width="4.67" height="2.1" rx="1.5" fill="url(#yg-light)"><title>1989: 309 changes took effect</title></rect>
+<rect x="631.99" y="344.0" width="4.67" height="2.0" rx="1.5" fill="url(#yg-light)"><title>1990: 294 changes took effect</title></rect>
+<rect x="637.46" y="343.9" width="4.67" height="2.1" rx="1.5" fill="url(#yg-light)"><title>1991: 299 changes took effect</title></rect>
+<rect x="642.93" y="343.6" width="4.67" height="2.4" rx="1.5" fill="url(#yg-light)"><title>1992: 350 changes took effect</title></rect>
+<rect x="648.40" y="343.0" width="4.67" height="3.0" rx="1.5" fill="url(#yg-light)"><title>1993: 433 changes took effect</title></rect>
+<rect x="653.87" y="342.0" width="4.67" height="4.0" rx="1.5" fill="url(#yg-light)"><title>1994: 574 changes took effect</title></rect>
+<rect x="659.34" y="342.7" width="4.67" height="3.3" rx="1.5" fill="url(#yg-light)"><title>1995: 478 changes took effect</title></rect>
+<rect x="664.81" y="342.1" width="4.67" height="3.9" rx="1.5" fill="url(#yg-light)"><title>1996: 566 changes took effect</title></rect>
+<rect x="670.28" y="339.9" width="4.67" height="6.1" rx="1.5" fill="url(#yg-light)"><title>1997: 887 changes took effect</title></rect>
+<rect x="675.75" y="342.0" width="4.67" height="4.0" rx="1.5" fill="url(#yg-light)"><title>1998: 582 changes took effect</title></rect>
+<rect x="681.22" y="341.0" width="4.67" height="5.0" rx="1.5" fill="url(#yg-light)"><title>1999: 731 changes took effect</title></rect>
+<rect x="686.69" y="336.6" width="4.67" height="9.4" rx="1.5" fill="url(#yg-light)"><title>2000: 1,363 changes took effect</title></rect>
+<text x="689.0" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5f6e66">2000</text>
+<rect x="692.16" y="335.7" width="4.67" height="10.3" rx="1.5" fill="url(#yg-light)"><title>2001: 1,493 changes took effect</title></rect>
+<rect x="697.64" y="335.6" width="4.67" height="10.3" rx="1.5" fill="url(#yg-light)"><title>2002: 1,500 changes took effect</title></rect>
+<rect x="703.11" y="335.2" width="4.67" height="10.8" rx="1.5" fill="url(#yg-light)"><title>2003: 1,562 changes took effect</title></rect>
+<rect x="708.58" y="332.5" width="4.67" height="13.5" rx="1.5" fill="url(#yg-light)"><title>2004: 1,952 changes took effect</title></rect>
+<rect x="714.05" y="335.5" width="4.67" height="10.5" rx="1.5" fill="url(#yg-light)"><title>2005: 1,520 changes took effect</title></rect>
+<rect x="719.52" y="336.2" width="4.67" height="9.8" rx="1.5" fill="url(#yg-light)"><title>2006: 1,414 changes took effect</title></rect>
+<rect x="724.99" y="336.3" width="4.67" height="9.7" rx="1.5" fill="url(#yg-light)"><title>2007: 1,404 changes took effect</title></rect>
+<rect x="730.46" y="331.3" width="4.67" height="14.7" rx="1.5" fill="url(#yg-light)"><title>2008: 2,136 changes took effect</title></rect>
+<rect x="735.93" y="332.7" width="4.67" height="13.3" rx="1.5" fill="url(#yg-light)"><title>2009: 1,921 changes took effect</title></rect>
+<rect x="741.40" y="320.2" width="4.67" height="25.8" rx="1.5" fill="url(#yg-light)"><title>2010: 3,743 changes took effect</title></rect>
+<rect x="746.87" y="325.3" width="4.67" height="20.7" rx="1.5" fill="url(#yg-light)"><title>2011: 2,995 changes took effect</title></rect>
+<rect x="752.34" y="321.6" width="4.67" height="24.4" rx="1.5" fill="url(#yg-light)"><title>2012: 3,542 changes took effect</title></rect>
+<rect x="757.81" y="324.4" width="4.67" height="21.6" rx="1.5" fill="url(#yg-light)"><title>2013: 3,132 changes took effect</title></rect>
+<rect x="763.28" y="317.7" width="4.67" height="28.3" rx="1.5" fill="url(#yg-light)"><title>2014: 4,106 changes took effect</title></rect>
+<rect x="768.75" y="313.3" width="4.67" height="32.7" rx="1.5" fill="url(#yg-light)"><title>2015: 4,733 changes took effect</title></rect>
+<rect x="774.22" y="302.6" width="4.67" height="43.4" rx="1.5" fill="url(#yg-light)"><title>2016: 6,294 changes took effect</title></rect>
+<rect x="779.69" y="290.8" width="4.67" height="55.2" rx="1.5" fill="url(#yg-light)"><title>2017: 7,999 changes took effect</title></rect>
+<rect x="785.16" y="279.9" width="4.67" height="66.1" rx="1.5" fill="url(#yg-light)"><title>2018: 9,581 changes took effect</title></rect>
+<rect x="790.64" y="286.4" width="4.67" height="59.6" rx="1.5" fill="url(#yg-light)"><title>2019: 8,637 changes took effect</title></rect>
+<rect x="796.11" y="274.6" width="4.67" height="71.4" rx="1.5" fill="url(#yg-light)"><title>2020: 10,351 changes took effect</title></rect>
+<text x="798.4" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5f6e66">2020</text>
+<rect x="801.58" y="266.6" width="4.67" height="79.4" rx="1.5" fill="url(#yg-light)"><title>2021: 11,504 changes took effect</title></rect>
+<rect x="807.05" y="256.3" width="4.67" height="89.7" rx="1.5" fill="url(#yg-light)"><title>2022: 13,004 changes took effect</title></rect>
+<rect x="812.52" y="252.4" width="4.67" height="93.6" rx="1.5" fill="url(#yg-light)"><title>2023: 13,568 changes took effect</title></rect>
+<rect x="817.99" y="254.4" width="4.67" height="91.6" rx="1.5" fill="url(#yg-light)"><title>2024: 13,270 changes took effect</title></rect>
+<rect x="823.46" y="250.7" width="4.67" height="95.3" rx="1.5" fill="url(#yg-light)"><title>2025: 13,814 changes took effect</title></rect>
+<text x="825.8" y="242.7" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#14201a">13,814 in 2025</text>
+<rect x="828.93" y="269.0" width="4.67" height="77.0" rx="1.5" fill="url(#yg-light)"><title>2026: 11,161 changes took effect</title></rect>
+<text x="46" y="382" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6e66">169,849 changes dated by their in-force day; 3,144 carry no in-force date.</text>
+<rect x="28" y="412" width="824" height="197" rx="8" fill="#f4f6f5"/>
+<text x="46" y="440" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#14201a">Completeness, checked against the official sources on Nov 21, 2026</text>
+<text x="46.0" y="470" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#14201a">Constitution</text>
+<text x="46.0" y="491" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6e66">held in the repository</text>
+<g><title>Constitution: 100%</title><rect x="294.0" y="464.0" width="62.0" height="4" rx="2" fill="#e7efe9"/><rect x="294.0" y="464.0" width="62.0" height="4" rx="2" fill="#1a7f4b"/></g>
+<text x="420.0" y="470" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#14201a">100%</text>
+<text x="460.0" y="470" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#14201a">Regional law</text>
+<text x="460.0" y="491" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6e66">law-making units held</text>
+<g><title>Regional law: 90%</title><rect x="708.0" y="464.0" width="62.0" height="4" rx="2" fill="#e7efe9"/><rect x="708.0" y="464.0" width="55.7" height="4" rx="2" fill="#1a7f4b"/></g>
+<text x="834.0" y="470" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#14201a">90%</text>
+<text x="46.0" y="515" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#14201a">Main codes</text>
+<text x="46.0" y="536" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6e66">share of the essential codes held</text>
+<g><title>Main codes: 100%</title><rect x="294.0" y="509.0" width="62.0" height="4" rx="2" fill="#e7efe9"/><rect x="294.0" y="509.0" width="62.0" height="4" rx="2" fill="#1a7f4b"/></g>
+<text x="420.0" y="515" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#14201a">100%</text>
+<text x="460.0" y="515" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#14201a">Case law</text>
+<text x="460.0" y="536" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6e66">top courts held</text>
+<g><title>Case law: 0%</title><rect x="708.0" y="509.0" width="62.0" height="4" rx="2" fill="#e7efe9"/></g>
+<text x="834.0" y="515" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#14201a">0%</text>
+<text x="46.0" y="560" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#14201a">National law</text>
+<text x="46.0" y="581" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6e66">acts held, of the official total</text>
+<g><title>National law: 100%</title><rect x="294.0" y="554.0" width="62.0" height="4" rx="2" fill="#e7efe9"/><rect x="294.0" y="554.0" width="62.0" height="4" rx="2" fill="#1a7f4b"/></g>
+<text x="420.0" y="560" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#14201a">100%</text>
+<rect x="28" y="625" width="824" height="152" rx="8" fill="#f4f6f5"/>
+<text x="46" y="653" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#14201a">Correctness of what is held</text>
+<text x="46.0" y="683" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#14201a">Changes with an in-force date</text>
+<text x="46.0" y="704" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6e66">share of changes</text>
+<g><title>Changes with an in-force date: 98%</title><rect x="294.0" y="677.0" width="62.0" height="4" rx="2" fill="#e7efe9"/><rect x="294.0" y="677.0" width="60.9" height="4" rx="2" fill="#1a7f4b"/></g>
+<text x="420.0" y="683" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#14201a">98%</text>
+<text x="460.0" y="683" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#14201a">Corpora for this country in global-law</text>
+<text x="460.0" y="704" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6e66">national acts: 1</text>
+<text x="834.0" y="683" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#14201a">1</text>
+<text x="46.0" y="728" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#14201a">Changes citing their official source</text>
+<text x="46.0" y="749" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6e66">a Source line or link in the commit</text>
+<g><title>Changes citing their official source: 99.6%</title><rect x="294.0" y="722.0" width="62.0" height="4" rx="2" fill="#e7efe9"/><rect x="294.0" y="722.0" width="61.7" height="4" rx="2" fill="#1a7f4b"/></g>
+<text x="420.0" y="728" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#14201a">99.6%</text>
+<text x="460.0" y="728" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#14201a">Checked against the official source</text>
+<text x="460.0" y="749" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6e66">the date the repository states</text>
+<text x="834.0" y="728" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#14201a">Oct 28, 2026</text>
+</svg>
